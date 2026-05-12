@@ -1,0 +1,9 @@
+tool,free_tier,public_pricing,sdk_free_setup,utm_link_tracking,wallet_quality_scoring,spend_tracking,onchain_conversion_tracking,multi_chain,solana_support,ton_support,identity_graph,product_analytics,self_serve_signup
+Web3 Trackers,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+Formo,no,yes,no,partial,yes,unknown,yes,yes,unknown,no,no,yes,yes
+Spindl,unknown,no,unknown,unknown,unknown,unknown,yes,yes,unknown,unknown,yes,partial,no
+Addressable,no,no,unknown,unknown,unknown,unknown,yes,yes,unknown,unknown,yes,yes,no
+Dune,yes,yes,yes,no,no,no,partial,yes,yes,no,no,no,yes
+Cookie3,yes,partial,no,partial,yes,unknown,partial,yes,unknown,no,no,yes,yes
+Safary,yes,partial,partial,yes,unknown,unknown,partial,yes,unknown,no,no,no,yes
+Nansen,yes,yes,yes,no,yes,no,no,yes,yes,no,no,no,yes

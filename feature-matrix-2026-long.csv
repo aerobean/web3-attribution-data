@@ -1,0 +1,105 @@
+tool,feature,value
+Web3 Trackers,Free tier,yes
+Web3 Trackers,Public pricing,yes
+Web3 Trackers,SDK-free setup,yes
+Web3 Trackers,UTM/link tracking,yes
+Web3 Trackers,Wallet quality scoring,yes
+Web3 Trackers,Spend tracking,yes
+Web3 Trackers,On-chain conversion tracking,yes
+Web3 Trackers,Multi-chain,yes
+Web3 Trackers,Solana support,yes
+Web3 Trackers,TON support,yes
+Web3 Trackers,Identity graph,no
+Web3 Trackers,Product analytics,no
+Web3 Trackers,Self-serve signup,yes
+Formo,Free tier,no
+Formo,Public pricing,yes
+Formo,SDK-free setup,no
+Formo,UTM/link tracking,partial
+Formo,Wallet quality scoring,yes
+Formo,Spend tracking,unknown
+Formo,On-chain conversion tracking,yes
+Formo,Multi-chain,yes
+Formo,Solana support,unknown
+Formo,TON support,no
+Formo,Identity graph,no
+Formo,Product analytics,yes
+Formo,Self-serve signup,yes
+Spindl,Free tier,unknown
+Spindl,Public pricing,no
+Spindl,SDK-free setup,unknown
+Spindl,UTM/link tracking,unknown
+Spindl,Wallet quality scoring,unknown
+Spindl,Spend tracking,unknown
+Spindl,On-chain conversion tracking,yes
+Spindl,Multi-chain,yes
+Spindl,Solana support,unknown
+Spindl,TON support,unknown
+Spindl,Identity graph,yes
+Spindl,Product analytics,partial
+Spindl,Self-serve signup,no
+Addressable,Free tier,no
+Addressable,Public pricing,no
+Addressable,SDK-free setup,unknown
+Addressable,UTM/link tracking,unknown
+Addressable,Wallet quality scoring,unknown
+Addressable,Spend tracking,unknown
+Addressable,On-chain conversion tracking,yes
+Addressable,Multi-chain,yes
+Addressable,Solana support,unknown
+Addressable,TON support,unknown
+Addressable,Identity graph,yes
+Addressable,Product analytics,yes
+Addressable,Self-serve signup,no
+Dune,Free tier,yes
+Dune,Public pricing,yes
+Dune,SDK-free setup,yes
+Dune,UTM/link tracking,no
+Dune,Wallet quality scoring,no
+Dune,Spend tracking,no
+Dune,On-chain conversion tracking,partial
+Dune,Multi-chain,yes
+Dune,Solana support,yes
+Dune,TON support,no
+Dune,Identity graph,no
+Dune,Product analytics,no
+Dune,Self-serve signup,yes
+Cookie3,Free tier,yes
+Cookie3,Public pricing,partial
+Cookie3,SDK-free setup,no
+Cookie3,UTM/link tracking,partial
+Cookie3,Wallet quality scoring,yes
+Cookie3,Spend tracking,unknown
+Cookie3,On-chain conversion tracking,partial
+Cookie3,Multi-chain,yes
+Cookie3,Solana support,unknown
+Cookie3,TON support,no
+Cookie3,Identity graph,no
+Cookie3,Product analytics,yes
+Cookie3,Self-serve signup,yes
+Safary,Free tier,yes
+Safary,Public pricing,partial
+Safary,SDK-free setup,partial
+Safary,UTM/link tracking,yes
+Safary,Wallet quality scoring,unknown
+Safary,Spend tracking,unknown
+Safary,On-chain conversion tracking,partial
+Safary,Multi-chain,yes
+Safary,Solana support,unknown
+Safary,TON support,no
+Safary,Identity graph,no
+Safary,Product analytics,no
+Safary,Self-serve signup,yes
+Nansen,Free tier,yes
+Nansen,Public pricing,yes
+Nansen,SDK-free setup,yes
+Nansen,UTM/link tracking,no
+Nansen,Wallet quality scoring,yes
+Nansen,Spend tracking,no
+Nansen,On-chain conversion tracking,no
+Nansen,Multi-chain,yes
+Nansen,Solana support,yes
+Nansen,TON support,no
+Nansen,Identity graph,no
+Nansen,Product analytics,no
+Nansen,Self-serve signup,yes
